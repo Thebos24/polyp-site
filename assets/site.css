@@ -192,3 +192,7 @@ p { margin: 0 0 1em; }
 .post-list { list-style: none; padding: 0; margin: 1rem 0 0; }
 .post-list li { margin-bottom: 1rem; }
 .post-list a { font-weight: 700; font-size: 1.15rem; }
+/* Google Play badge (T-22.5): Google's own image with only its empty edge trimmed, the same 48 px high as the
+   App Store badge, as Google's badge guidelines ask. */
+.play-badge { padding: 4px 0; }
+.play-badge img { height: 48px; width: auto; }
