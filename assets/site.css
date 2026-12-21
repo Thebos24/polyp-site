@@ -196,3 +196,31 @@ p { margin: 0 0 1em; }
    App Store badge, as Google's badge guidelines ask. */
 .play-badge { padding: 4px 0; }
 .play-badge img { height: 48px; width: auto; }
+
+.post table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.4rem 0;
+  background: var(--surface);
+  border: 1px solid var(--separator);
+  border-radius: var(--r-m);
+  overflow: hidden;
+  font-size: .95rem;
+}
+.post th, .post td {
+  text-align: left;
+  padding: .75rem .9rem;
+  border-bottom: 1px solid var(--separator);
+  vertical-align: top;
+}
+.post th {
+  color: var(--text);
+  font-weight: 700;
+  background: var(--raised);
+}
+.post td {
+  color: var(--text-2);
+}
+.post tbody tr:last-child td {
+  border-bottom: 0;
+}
